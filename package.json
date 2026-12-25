@@ -1,6 +1,7 @@
 {
   "name": "rqa-affiliate-postback",
   "private": true,
+  "main": "index.js",
   "engines": {
     "node": ">=18"
   },
